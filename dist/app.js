@@ -4,10 +4,11 @@
   const video = $('#hero-video');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const chapters = [
-    {label:'A home, beautifully imagined', title:'Extraordinary spaces.<br><em>Everyday living.</em>', description:'A little more warmth. A little more you.<br> Interiors that turn a house into your favourite place.', start:0.12, end:6.9},
-    {label:'The heart of your home', title:'More than a kitchen.<br><em>A place to connect.</em>', description:'For the first coffee and the longest conversations.<br> Beautifully considered. Made for everyday life.', start:7, end:10.7},
-    {label:'Room for your best ideas', title:'A quieter corner.<br><em>A clearer mind.</em>', description:'Natural light. Thoughtful storage. Space to think.<br> A workspace that makes room for possibility.', start:11, end:15.4},
-    {label:'Your personal retreat', title:'Leave the world behind.<br><em>Come home to calm.</em>', description:'Soft textures, warm tones and a slower rhythm.<br> Your own little sanctuary, beautifully imagined.', start:15.6, end:19.7}
+    {label:'A home, beautifully imagined', title:'Extraordinary spaces.<br><em>Everyday living.</em>', description:'A little more warmth. A little more you.<br> Interiors that turn a house into your favourite place.', start:0.12, end:2.2},
+    {label:'Your own quiet world', title:'A softer end to the day.<br><em>A beautiful new beginning.</em>', description:'Layered textures. Gentle light. Thoughtful details.<br> A bedroom made for your slower moments.', start:4.1, end:6.1},
+    {label:'The heart of your home', title:'More than a kitchen.<br><em>A place to connect.</em>', description:'For the first coffee and the longest conversations.<br> Beautifully considered. Made for everyday life.', start:6.9, end:8.1},
+    {label:'Room for your best ideas', title:'A quieter corner.<br><em>A clearer mind.</em>', description:'Natural light. Thoughtful storage. Space to think.<br> A workspace that makes room for possibility.', start:12, end:14.4},
+    {label:'Your personal retreat', title:'Leave the world behind.<br><em>Come home to calm.</em>', description:'Warm lighting, tactile finishes and a slower rhythm.<br> A private sanctuary, beautifully imagined.', start:16.1, end:19.5}
   ];
   const film = $('.film-scroll'), layer = $('.film-layer'), copy = $('#hero-copy');
   const buttons = [...document.querySelectorAll('[data-chapter]')];
@@ -38,8 +39,8 @@
     $('#site-header').classList.toggle('solid',scrollY>70);
     $('#film-progress').style.width = `${progress*100}%`;
     if(motion) {
-      const index = Math.min(3,Math.floor(progress*4));
-      const local = Math.min(1,progress*4-index);
+      const index = Math.min(chapters.length-1,Math.floor(progress*chapters.length));
+      const local = Math.min(1,progress*chapters.length-index);
       displayChapter(index);
       desiredTime = chapters[index].start+(chapters[index].end-chapters[index].start)*local;
       if(Math.abs(desiredTime-previousTime)>.02){seek();previousTime=desiredTime;}
@@ -64,7 +65,7 @@
     displayChapter(index);
     desiredTime=chapters[index].start;
     seek();
-    if(motion&&!reduced.matches){const top=scrollY+film.getBoundingClientRect().top;scrollTo({top:top+(film.offsetHeight-innerHeight)*(index/4+.01),behavior:'smooth'});}
+    if(motion&&!reduced.matches){const top=scrollY+film.getBoundingClientRect().top;scrollTo({top:top+(film.offsetHeight-innerHeight)*(index/chapters.length+.01),behavior:'smooth'});}
   }));
   document.querySelectorAll('video[data-still]').forEach(v=>{
     const setStill=()=>{v.pause();v.currentTime=Number(v.dataset.still);};
