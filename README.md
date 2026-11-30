@@ -1,9 +1,9 @@
-# Galaxy Interiors
+# Galaxy Interiors homepage
 
-Buildless responsive interior website using the supplied 20-second architectural film and an SVG brand mark redrawn from the supplied company reference.
+Homepage only. Run `node server.cjs` and open http://127.0.0.1:4173/.
 
-Run `node server.cjs`, then open http://127.0.0.1:4173.
+The new supplied 10-second video (`dist/assets/interior-film-v2.mp4`) is controlled by scroll position. The homepage includes word reveals, image parallax, a pinned oversized marquee with a central image that expands to fill the viewport, and a three-room image wipe sequence. Menu links stay on this homepage. No additional pages were built.
 
-The first section is a sticky scroll-controlled video journey with five curated chapters, depth transforms, chapter navigation, a motion toggle, and reduced-motion support. Room previews use timestamps from the same film. The project brief is generated locally and can be downloaded; no submissions or personal data are sent to a server. Add verified company contact details when available.
+Brand colours and the existing SVG mark are retained. The generated interiors are labelled as AI design concepts. The project brief is generated on the visitor's device; no information is submitted to a server. Motion can be disabled in the footer; system reduced-motion preferences are respected. Fonts have system fallbacks.
 
-Deployable assets are in `dist/`. The unmodified reference photograph is retained at `dist/assets/original-logo.jpeg`. The supplied video remains unmodified; text and brand are rendered as website overlays. Fonts use Google Fonts with system fallbacks.
+See [ASSETS.md](ASSETS.md) for image provenance and generation prompts.
