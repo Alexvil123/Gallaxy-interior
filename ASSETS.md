@@ -25,3 +25,11 @@ Prompt: Use case: photorealistic-natural. One cinematic architectural editorial 
 - Active video: `dist/assets/interior-film-v2.mp4`, copied from the user's `gemini_generated_video_e6e3dbbc.mp4`; unmodified.
 - Brand mark: existing `dist/assets/brand-mark.svg`, based on the supplied company logo reference.
 - Animation reference: https://stillform.homes/#marquee-transition — observed for moving typography, pinned imagery, and image expansion. Reference website images, text, and source code were not copied.
+
+## Material detail — premium homepage update
+
+Saved file: `dist/assets/material-detail-ai.webp`.
+
+Tool: built-in ImageGen, optimized to WebP for this homepage.
+
+Prompt: Use case: photorealistic-natural. Create a single landscape 3:2 architectural editorial detail photograph for a premium contemporary interior design studio homepage. Tight close-up of beautifully crafted dark walnut joinery meeting a thick honed ivory travertine ledge, a slim brushed brass inlay, a folded piece of natural ivory linen and one small sculptural charcoal ceramic bowl. Afternoon sunlight grazes the surface from the left, revealing wood grain, fine pores of stone, woven fibres and subtle patina. Deep shadow on the right, very restrained sophisticated composition, warm natural tones, shallow but realistic depth of field, tactile magazine photography, no people, no writing, no logo, no watermark, no collage. Emphasize honest materials and precision craftsmanship. Entire image is a realistic full-bleed interior detail, not floating sample swatches.

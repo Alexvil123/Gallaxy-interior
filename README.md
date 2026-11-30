@@ -7,3 +7,5 @@ The new supplied 10-second video (`dist/assets/interior-film-v2.mp4`) autoplays 
 Brand colours and the existing SVG mark are retained. The generated interiors are labelled as AI design concepts. The project brief is generated on the visitor's device; no information is submitted to a server. Motion can be disabled in the footer; system reduced-motion preferences are respected. Fonts have system fallbacks.
 
 See [ASSETS.md](ASSETS.md) for image provenance and generation prompts.
+
+The premium homepage adds an editorial material-detail section, compact desktop anchor navigation, refined typography and shorter pinned sequences. The hero has no pause button or scroll prompt. The footer motion toggle controls visual scroll effects; it does not pause the video.
